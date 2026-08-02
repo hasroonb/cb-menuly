@@ -1,0 +1,26 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+terraform.exe
+*.tfplan
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# AWS
+.aws/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
